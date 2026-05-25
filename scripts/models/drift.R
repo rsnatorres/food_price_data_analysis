@@ -242,9 +242,9 @@ ggplot(df_combined_tidy, aes(x = date, y = values)) +
                ncol=1, 
                scales='fixed',
                labeller = as_labeller(c(
-                 "in_natura_ingredientes_culinario" = "In Natura",
-                 "processados" = "Processed",
-                 "ultraprocessados" = "Ultraprocessed"
+                 "in_natura_ingredientes_culinario" = "Unprocessed or minimally processed foods and culinary ingredients",
+                 "processados" = "Processed foods",
+                 "ultraprocessados" = "Ultra-processed foods products"
                ))) +
   
   
@@ -261,12 +261,12 @@ ggplot(df_combined_tidy, aes(x = date, y = values)) +
       "ultraprocessados.forecast" = "#c0392b"
     ),
     labels = c(
-      "in_natura_ingredientes_culinario.observed" = "In Natura (Observed)",
-      "in_natura_ingredientes_culinario.forecast" = "In Natura (Forecasted)",
-      "processados.observed" = "Processed (Observed)",
-      "processados.forecast" = "Processed (Forecasted)",
-      "ultraprocessados.observed" = "Ultraprocessed (Observed)",
-      "ultraprocessados.forecast" = "Ultraprocessed (Forecasted)"
+      "in_natura_ingredientes_culinario.observed" = "Unprocessed or minimally processed foods \n and culinary ingredients (Observed)",
+      "in_natura_ingredientes_culinario.forecast" = "Unprocessed or minimally processed foods \n and culinary ingredients (Forecasted)",
+      "processados.observed" = "Processed foods (Observed)",
+      "processados.forecast" = "Processed foods (Forecasted)",
+      "ultraprocessados.observed" = "Ultraprocessed food products \n (Observed)",
+      "ultraprocessados.forecast" = "Ultraprocessed food products \n (Forecasted)"
     ),
     breaks = c(
       "in_natura_ingredientes_culinario.observed",
